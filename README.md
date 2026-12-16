@@ -156,3 +156,8 @@ limitation purposes.
 v1.8.2 - 2018-01-04:
 - Added AST obfuscation functions, which obfuscates by manipulating the structure of
 the AbstractSyntaxTree without using many special characters.
+
+## Related
+
+For protecting proprietary scripts you ship (not offensive testing), see [PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator).
+
